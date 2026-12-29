@@ -19,5 +19,25 @@
       "name": "Linear-Regression",
       "branch": "main"
     }
+  },
+  {
+    "id": "logistic-regression",
+    "title": "Logistic Regression, Step by Step",
+    "type": "course",
+    "description": "Predict the chance of a yes, such as a patient missing an appointment, and see how the model gets there. The first two lessons are ready: meet the model, then work it by hand on five patients. More lessons are being added. For beginners who know basic Python and pandas.",
+    "author": "Vinod Seth",
+    "thumbnail": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&q=80",
+    "tags": [
+      "Machine Learning",
+      "Classification",
+      "Python",
+      "pandas",
+      "scikit-learn"
+    ],
+    "repository": {
+      "owner": "courseflow-content",
+      "name": "Logistic-Regression",
+      "branch": "main"
+    }
   }
 ]
