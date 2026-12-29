@@ -40,5 +40,25 @@
       "name": "Logistic-Regression",
       "branch": "main"
     }
+  },
+  {
+    "id": "decision-trees",
+    "title": "Decision Trees, Step by Step",
+    "type": "course",
+    "description": "Predict by asking one yes/no question after another, and end with a model anyone can follow on one page. Meet the model at a post-office counter, then see how it chooses its questions on six repair jobs, worked by hand. The step-by-step build is being written. For beginners who know basic Python and pandas.",
+    "author": "Vinod Seth",
+    "thumbnail": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=800&q=80",
+    "tags": [
+      "Machine Learning",
+      "Classification",
+      "Python",
+      "pandas",
+      "scikit-learn"
+    ],
+    "repository": {
+      "owner": "courseflow-content",
+      "name": "Decision-Trees",
+      "branch": "main"
+    }
   }
 ]
