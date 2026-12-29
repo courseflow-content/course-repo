@@ -60,5 +60,25 @@
       "name": "Decision-Trees",
       "branch": "main"
     }
+  },
+  {
+    "id": "random-forest",
+    "title": "Random Forest, Step by Step",
+    "type": "course",
+    "description": "Ask many different decision trees and combine their answers. Meet the model through a power cut, work the idea by hand with three tiny trees, then build one in 15 steps: will a second-hand item listed online sell within a week? For beginners who know basic Python and pandas.",
+    "author": "Vinod Seth",
+    "thumbnail": "https://images.unsplash.com/photo-1448375240586-882707db888b?w=800&q=80",
+    "tags": [
+      "Machine Learning",
+      "Classification",
+      "Python",
+      "pandas",
+      "scikit-learn"
+    ],
+    "repository": {
+      "owner": "courseflow-content",
+      "name": "Random-Forest",
+      "branch": "main"
+    }
   }
 ]
