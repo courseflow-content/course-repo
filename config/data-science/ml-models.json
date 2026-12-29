@@ -24,7 +24,7 @@
     "id": "logistic-regression",
     "title": "Logistic Regression, Step by Step",
     "type": "course",
-    "description": "Predict the chance of a yes, such as a patient missing an appointment, and see how the model gets there. The first two lessons are ready: meet the model, then work it by hand on five patients. More lessons are being added. For beginners who know basic Python and pandas.",
+    "description": "Predict the chance of a yes, such as a patient missing an appointment, and decide when to act on it. Work the idea by hand on five patients, then build a model in fifteen small steps from a clinic's messy records. Optional extras: Ridge and Lasso, rare events, three or more groups, assumptions and the statistics report. For beginners who know basic Python and pandas.",
     "author": "Vinod Seth",
     "thumbnail": "https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&q=80",
     "tags": [
@@ -32,7 +32,8 @@
       "Classification",
       "Python",
       "pandas",
-      "scikit-learn"
+      "scikit-learn",
+      "statsmodels"
     ],
     "repository": {
       "owner": "courseflow-content",
