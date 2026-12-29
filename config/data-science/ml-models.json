@@ -1,0 +1,23 @@
+[
+  {
+    "id": "linear-regression",
+    "title": "Linear Regression, Step by Step",
+    "type": "course",
+    "description": "Predict a number, such as a price, and explain how you got it. Meet the model on five cars, then build one in fifteen small steps from a messy file of 2,000 used cars. Optional extras: curves, Ridge and Lasso, assumptions and the statistics report. For beginners who know basic Python and pandas.",
+    "author": "Vinod Seth",
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "tags": [
+      "Machine Learning",
+      "Regression",
+      "Python",
+      "pandas",
+      "scikit-learn",
+      "statsmodels"
+    ],
+    "repository": {
+      "owner": "courseflow-content",
+      "name": "Linear-Regression",
+      "branch": "main"
+    }
+  }
+]

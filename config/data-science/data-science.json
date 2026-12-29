@@ -24,6 +24,12 @@
     "configFile": "config/data-science/ml-foundations.json"
   },
   {
+    "id": "ds-ml-models",
+    "title": "Machine Learning Models",
+    "type": "subcategory",
+    "configFile": "config/data-science/ml-models.json"
+  },
+  {
     "id": "ds-genai",
     "title": "Data Science & Generative AI",
     "type": "subcategory",
